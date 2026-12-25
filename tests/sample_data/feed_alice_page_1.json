@@ -1,0 +1,121 @@
+{
+  "feed": [
+    {
+      "post": {
+        "uri": "at://did:plc:alice/app.bsky.feed.post/pinned",
+        "cid": "cid-pinned",
+        "author": {
+          "did": "did:plc:alice",
+          "handle": "alice.example.com",
+          "displayName": "Alice"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2024-01-01T00:00:00.000Z",
+          "langs": [
+            "en"
+          ],
+          "text": "Pinned: my site",
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "uri": "https://pinned.example.net/",
+              "title": "Pinned site",
+              "description": "Sample"
+            }
+          }
+        },
+        "replyCount": 0,
+        "repostCount": 0,
+        "likeCount": 1,
+        "quoteCount": 0,
+        "indexedAt": "2024-01-01T00:00:00.000Z",
+        "labels": []
+      },
+      "reason": {
+        "$type": "app.bsky.feed.defs#reasonPin"
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:alice/app.bsky.feed.post/card",
+        "cid": "cid-card",
+        "author": {
+          "did": "did:plc:alice",
+          "handle": "alice.example.com",
+          "displayName": "Alice"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-12-26T10:00:00.000Z",
+          "langs": [
+            "en"
+          ],
+          "text": "Lovely guide",
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "uri": "https://www.example.org/garden/?utm_source=bluesky",
+              "title": "Growing tomatoes <b>indoors</b> & out",
+              "description": "Sample"
+            }
+          }
+        },
+        "replyCount": 0,
+        "repostCount": 0,
+        "likeCount": 1,
+        "quoteCount": 0,
+        "indexedAt": "2026-12-26T10:00:00.000Z",
+        "labels": [],
+        "embed": {
+          "$type": "app.bsky.embed.external#view",
+          "external": {
+            "uri": "https://www.example.org/garden/?utm_source=bluesky",
+            "title": "Growing tomatoes <b>indoors</b> & out",
+            "description": "Sample"
+          }
+        }
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:alice/app.bsky.feed.post/again",
+        "cid": "cid-again",
+        "author": {
+          "did": "did:plc:alice",
+          "handle": "alice.example.com",
+          "displayName": "Alice"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-12-26T09:00:00.000Z",
+          "langs": [
+            "en"
+          ],
+          "text": "Sharing it again",
+          "facets": [
+            {
+              "index": {
+                "byteStart": 0,
+                "byteEnd": 4
+              },
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "http://example.org/garden"
+                }
+              ]
+            }
+          ]
+        },
+        "replyCount": 0,
+        "repostCount": 0,
+        "likeCount": 1,
+        "quoteCount": 0,
+        "indexedAt": "2026-12-26T09:00:00.000Z",
+        "labels": []
+      }
+    }
+  ],
+  "cursor": "alice-2"
+}

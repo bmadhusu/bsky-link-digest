@@ -1,0 +1,80 @@
+{
+  "feed": [
+    {
+      "post": {
+        "uri": "at://did:plc:dave/app.bsky.feed.post/old",
+        "cid": "cid-old",
+        "author": {
+          "did": "did:plc:dave",
+          "handle": "dave.example.com",
+          "displayName": "Dave"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2023-05-05T05:00:00.000Z",
+          "langs": [
+            "en"
+          ],
+          "text": "An old favourite",
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "uri": "https://classic.example.net/essay",
+              "title": "A classic essay",
+              "description": "Sample"
+            }
+          }
+        },
+        "replyCount": 0,
+        "repostCount": 0,
+        "likeCount": 1,
+        "quoteCount": 0,
+        "indexedAt": "2023-05-05T05:00:00.000Z",
+        "labels": []
+      },
+      "reason": {
+        "$type": "app.bsky.feed.defs#reasonRepost",
+        "by": {
+          "did": "did:plc:alice",
+          "handle": "alice.example.com",
+          "displayName": "Alice"
+        },
+        "indexedAt": "2026-12-25T20:00:00.000Z"
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:alice/app.bsky.feed.post/too-old",
+        "cid": "cid-too-old",
+        "author": {
+          "did": "did:plc:alice",
+          "handle": "alice.example.com",
+          "displayName": "Alice"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-12-25T11:00:00.000Z",
+          "langs": [
+            "en"
+          ],
+          "text": "Yesterday",
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "uri": "https://too-old.example.net/",
+              "title": "Too old",
+              "description": "Sample"
+            }
+          }
+        },
+        "replyCount": 0,
+        "repostCount": 0,
+        "likeCount": 1,
+        "quoteCount": 0,
+        "indexedAt": "2026-12-25T11:00:00.000Z",
+        "labels": []
+      }
+    }
+  ],
+  "cursor": "alice-3"
+}

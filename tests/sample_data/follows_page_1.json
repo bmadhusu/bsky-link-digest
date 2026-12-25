@@ -1,0 +1,20 @@
+{
+  "subject": {
+    "did": "did:plc:me",
+    "handle": "me.example.com",
+    "displayName": "Me"
+  },
+  "follows": [
+    {
+      "did": "did:plc:alice",
+      "handle": "alice.example.com",
+      "displayName": "Alice"
+    },
+    {
+      "did": "did:plc:bob",
+      "handle": "bob.example.com",
+      "displayName": "Bob"
+    }
+  ],
+  "cursor": "follows-2"
+}

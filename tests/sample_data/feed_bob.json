@@ -1,0 +1,190 @@
+{
+  "feed": [
+    {
+      "post": {
+        "uri": "at://did:plc:bob/app.bsky.feed.post/text",
+        "cid": "cid-text",
+        "author": {
+          "did": "did:plc:bob",
+          "handle": "bob.example.com",
+          "displayName": "Bob"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-12-26T08:00:00.000Z",
+          "langs": [
+            "en"
+          ],
+          "text": "example.org/garden",
+          "facets": [
+            {
+              "index": {
+                "byteStart": 0,
+                "byteEnd": 4
+              },
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "http://example.org/garden"
+                }
+              ]
+            }
+          ]
+        },
+        "replyCount": 0,
+        "repostCount": 0,
+        "likeCount": 1,
+        "quoteCount": 0,
+        "indexedAt": "2026-12-26T08:00:00.000Z",
+        "labels": []
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:bob/app.bsky.feed.post/quote",
+        "cid": "cid-quote",
+        "author": {
+          "did": "did:plc:bob",
+          "handle": "bob.example.com",
+          "displayName": "Bob"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-12-26T07:00:00.000Z",
+          "langs": [
+            "en"
+          ],
+          "text": "Good one",
+          "embed": {
+            "$type": "app.bsky.embed.record",
+            "record": {
+              "uri": "at://did:plc:erin/app.bsky.feed.post/quoted",
+              "cid": "cid-quoted"
+            }
+          }
+        },
+        "replyCount": 0,
+        "repostCount": 0,
+        "likeCount": 1,
+        "quoteCount": 0,
+        "indexedAt": "2026-12-26T07:00:00.000Z",
+        "labels": [],
+        "embed": {
+          "$type": "app.bsky.embed.record#view",
+          "record": {
+            "$type": "app.bsky.embed.record#viewRecord",
+            "uri": "at://did:plc:erin/app.bsky.feed.post/quoted",
+            "cid": "cid-quoted",
+            "author": {
+              "did": "did:plc:erin",
+              "handle": "erin.example.com",
+              "displayName": "Erin"
+            },
+            "value": {
+              "$type": "app.bsky.feed.post",
+              "createdAt": "2026-12-20T10:00:00.000Z",
+              "langs": [
+                "en"
+              ],
+              "text": "Read this",
+              "embed": {
+                "$type": "app.bsky.embed.external",
+                "external": {
+                  "uri": "https://quoted.example.net/story",
+                  "title": "The quoted story",
+                  "description": "Sample"
+                }
+              }
+            },
+            "indexedAt": "2026-12-20T10:00:00.000Z",
+            "embeds": []
+          }
+        }
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:bob/app.bsky.feed.post/quote-with-card",
+        "cid": "cid-quote-with-card",
+        "author": {
+          "did": "did:plc:bob",
+          "handle": "bob.example.com",
+          "displayName": "Bob"
+        },
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-12-26T06:00:00.000Z",
+          "langs": [
+            "en"
+          ],
+          "text": "Quote plus a video",
+          "embed": {
+            "$type": "app.bsky.embed.recordWithMedia",
+            "record": {
+              "$type": "app.bsky.embed.record",
+              "record": {
+                "uri": "at://did:plc:erin/app.bsky.feed.post/quoted",
+                "cid": "cid-quoted"
+              }
+            },
+            "media": {
+              "$type": "app.bsky.embed.external",
+              "external": {
+                "uri": "https://www.youtube.com/watch?v=abc123",
+                "title": "A video",
+                "description": "Sample"
+              }
+            }
+          }
+        },
+        "replyCount": 0,
+        "repostCount": 0,
+        "likeCount": 1,
+        "quoteCount": 0,
+        "indexedAt": "2026-12-26T06:00:00.000Z",
+        "labels": [],
+        "embed": {
+          "$type": "app.bsky.embed.recordWithMedia#view",
+          "record": {
+            "record": {
+              "$type": "app.bsky.embed.record#viewRecord",
+              "uri": "at://did:plc:erin/app.bsky.feed.post/quoted",
+              "cid": "cid-quoted",
+              "author": {
+                "did": "did:plc:erin",
+                "handle": "erin.example.com",
+                "displayName": "Erin"
+              },
+              "value": {
+                "$type": "app.bsky.feed.post",
+                "createdAt": "2026-12-20T10:00:00.000Z",
+                "langs": [
+                  "en"
+                ],
+                "text": "Read this",
+                "embed": {
+                  "$type": "app.bsky.embed.external",
+                  "external": {
+                    "uri": "https://quoted.example.net/story",
+                    "title": "The quoted story",
+                    "description": "Sample"
+                  }
+                }
+              },
+              "indexedAt": "2026-12-20T10:00:00.000Z",
+              "embeds": []
+            }
+          },
+          "media": {
+            "$type": "app.bsky.embed.external#view",
+            "external": {
+              "uri": "https://www.youtube.com/watch?v=abc123",
+              "title": "A video",
+              "description": "Sample"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
